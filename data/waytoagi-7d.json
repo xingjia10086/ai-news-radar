@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T04:27:18.490402Z",
+  "generated_at": "2026-12-16T15:31:18.556943Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
   "latest_date": "2026-12-15",
-  "count_today": 3,
+  "count_today": 7,
   "updates_today": [
     {
       "date": "2026-12-15",
@@ -14,7 +14,27 @@
     },
     {
       "date": "2026-12-15",
+      "title": "模型升级到 GPT-6.3 Astra，之前精心打磨的提示词还需要保留吗？OpenAI 在官方指南中建议，尝试逐条删掉笼统的指令，只保留真正影响交付结果的要求，再用相同的任务对比修改前后的效果。官方还公开了部分 Codex 系统提示词，涵盖如何让 AI 保持独立判断、遇到困难主动换思路、及时汇报进度，以及撰写对外文案、制作 3D 动画等具体场景。想优化现有提示词的朋友，可以直接参考官方的写法。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
       "title": "收藏了不少爆款视频和图文，想借鉴它们的创意，却不知道怎么换成自己的内容？作者用popost实测复刻了 TikTok 上播放量超 649 万的解压视频、抖音热门动画和 Instagram 轮播图文。这篇保姆级教程，从工具安装、拆解爆款逻辑到替换人物和场景、调整画面细节，都附有实操案例和可复用的提示词。你也可以从收藏夹里挑一条喜欢的作品，跟着教程试试！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "剪视频时，为了几秒钟的画面，翻遍素材库也找不到合适的音效。因为自己深受其扰，大羽花了两个月，用 AI 给自己做了一款「大羽音效库」。这次新增的「声音设计大师」插件，可以直接在剪映、达芬奇等剪辑软件里使用。框选视频片段，就能一键生成与画面匹配的背景音乐、人物声音、环境声和特殊音效，还能通过提示词定制声音细节。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "作者从 OpenAI 官方精选的 21 个社区作品中，挑出了 10 个精彩案例，涵盖电影级动画、赛车游戏、全球飞行模拟器，甚至还有历史密文破译。部分案例附有原作者的制作思路和提示词，来看看还有哪些玩法值得尝试！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "不用鼠标键盘，动动嘴就能让 AI 操作电脑、画设计图，甚至用 Premiere 剪视频。OpenAI 发布的 Skydive，在电脑操作基准测试中，完成了人类平均需要两小时的任务，用时不到两分钟。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
@@ -23,7 +43,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 36,
+  "count_7d": 40,
   "updates_7d": [
     {
       "date": "2026-12-15",
@@ -32,7 +52,27 @@
     },
     {
       "date": "2026-12-15",
+      "title": "模型升级到 GPT-6.3 Astra，之前精心打磨的提示词还需要保留吗？OpenAI 在官方指南中建议，尝试逐条删掉笼统的指令，只保留真正影响交付结果的要求，再用相同的任务对比修改前后的效果。官方还公开了部分 Codex 系统提示词，涵盖如何让 AI 保持独立判断、遇到困难主动换思路、及时汇报进度，以及撰写对外文案、制作 3D 动画等具体场景。想优化现有提示词的朋友，可以直接参考官方的写法。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
       "title": "收藏了不少爆款视频和图文，想借鉴它们的创意，却不知道怎么换成自己的内容？作者用popost实测复刻了 TikTok 上播放量超 649 万的解压视频、抖音热门动画和 Instagram 轮播图文。这篇保姆级教程，从工具安装、拆解爆款逻辑到替换人物和场景、调整画面细节，都附有实操案例和可复用的提示词。你也可以从收藏夹里挑一条喜欢的作品，跟着教程试试！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "剪视频时，为了几秒钟的画面，翻遍素材库也找不到合适的音效。因为自己深受其扰，大羽花了两个月，用 AI 给自己做了一款「大羽音效库」。这次新增的「声音设计大师」插件，可以直接在剪映、达芬奇等剪辑软件里使用。框选视频片段，就能一键生成与画面匹配的背景音乐、人物声音、环境声和特殊音效，还能通过提示词定制声音细节。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "作者从 OpenAI 官方精选的 21 个社区作品中，挑出了 10 个精彩案例，涵盖电影级动画、赛车游戏、全球飞行模拟器，甚至还有历史密文破译。部分案例附有原作者的制作思路和提示词，来看看还有哪些玩法值得尝试！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "不用鼠标键盘，动动嘴就能让 AI 操作电脑、画设计图，甚至用 Premiere 剪视频。OpenAI 发布的 Skydive，在电脑操作基准测试中，完成了人类平均需要两小时的任务，用时不到两分钟。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
